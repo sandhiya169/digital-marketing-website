@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Premium Digital Marketing Agency</title>
+  <meta name="description"
+    content="Stackly is a premium performance marketing studio helping ambitious brands grow through data-driven paid media, SEO, and creative strategy.">
+
+  <!-- Google Fonts: Bricolage Grotesque (display) / Inter (body) / IBM Plex Mono (data & labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Cursor glow (desktop only, purely decorative) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ============================= -->
+  <!-- STICKY HEADER -->
+  <!-- ============================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <img src="assets/images/stackly-logo.png" alt="Stackly" class="logo-img">
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="404.html">About</a>
+        <a href="404.html">Services</a>
+        <a href="404.html">Blog</a>
+        <a href="404.html">Contact</a>
+        <a href="404.html">Dashboard</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="404.html" class="btn btn-primary btn-sm">Start a Project</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================= -->
+    <!-- HERO SECTION -->
+    <!-- ============================= -->
+    <section class="hero" id="home">
+      <div class="hero-mesh" aria-hidden="true">
+        <span class="blob blob-a"></span>
+        <span class="blob blob-b"></span>
+        <span class="blob blob-c"></span>
+      </div>
+      <div class="hero-grain" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-aos="fade-up">
+            <span class="eyebrow-dot"></span> Performance-led marketing, done premium
+          </p>
+          <h1 class="hero-headline" data-aos="fade-up" data-aos-delay="100">
+            We turn attention into
+            <span class="gradient-text">compounding growth.</span>
+          </h1>
+          <p class="hero-sub" data-aos="fade-up" data-aos-delay="200">
+            Stackly is a performance marketing studio for brands that want more than
+            vanity metrics — we build acquisition engines across paid, organic, and
+            lifecycle channels, and we show our work in real numbers.
+          </p>
+          <div class="hero-cta-row" data-aos="fade-up" data-aos-delay="300">
+            <a href="404.html" class="btn btn-primary btn-lg">Book a Growth Audit</a>
+            <a href="404.html" class="btn btn-glass btn-lg">See Our Work <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="hero-trust" data-aos="fade-up" data-aos-delay="380">
+            <div class="avatar-stack" aria-hidden="true">
+              <img src="assets/images/team-1.webp" alt="Team member 1">
+              <img src="assets/images/team-2.webp" alt="Team member 2">
+              <img src="assets/images/team-3.webp" alt="Team member 3">
+              <img src="assets/images/team-4.webp" alt="Team member 4">
+            </div>
+            <p><strong>4.9/5</strong> average client rating across 150+ campaigns</p>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos="fade-left" data-aos-delay="150">
+          <div class="hero-card tilt-card" id="heroCard">
+            <p class="mono-label">Live Campaign Snapshot</p>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="284" data-suffix="%">0%</span>
+              <span class="hero-stat-tag">Avg. ROAS lift, 90 days</span>
+            </div>
+            <div class="hero-sparkline" aria-hidden="true">
+              <svg viewBox="0 0 220 60" preserveAspectRatio="none">
+                <polyline points="0,50 20,45 40,47 60,35 80,38 100,22 120,26 140,14 160,18 180,8 200,10 220,2" />
+              </svg>
+            </div>
+            <div class="hero-card-footer">
+              <div>
+                <span class="hero-mini-num" data-count="1.2" data-decimals="1" data-suffix="M">0M</span>
+                <span class="hero-mini-tag">Monthly Impressions</span>
+              </div>
+              <div>
+                <span class="hero-mini-num" data-count="47" data-suffix="+">0+</span>
+                <span class="hero-mini-tag">Active Clients</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-a" aria-hidden="true">
+            <span class="chip-dot"></span> Campaign live
+          </div>
+          <div class="floating-chip chip-b" aria-hidden="true">
+            ↑ 38% CTR this week
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- MARQUEE: TRUSTED BY -->
+    <!-- ============================= -->
+    <section class="marquee-strip" aria-label="Trusted by leading brands">
+      <p class="marquee-label">Trusted by ambitious brands</p>
+      <div class="marquee-track" id="marqueeTrack"></div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- ABOUT US -->
+    <!-- ============================= -->
+    <section class="about section-light" id="about">
+      <div class="container about-grid">
+        <div class="about-media" data-aos="fade-right">
+          <div class="about-frame tilt-card">
+            <img class="about-frame-img" src="assets/images/digital-marketing-6.webp"
+              alt="The Stackly team working together in the studio" loading="lazy">
+            <div class="about-frame-scrim" aria-hidden="true"></div>
+            <!-- <p class="mono-label">Est. 2018</p> -->
+            <p class="about-frame-quote">"Marketing should be measured the same way finance is: in return, not reach."
+            </p>
+            <!-- <p class="about-frame-sign">— Stackly Founding Principle</p> -->
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow" data-aos="fade-up"><span class="eyebrow-dot"></span> About Stackly</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+            A marketing team that thinks like operators, not agencies.
+          </h2>
+          <p class="section-lead" data-aos="fade-up" data-aos-delay="150">
+            We started Stackly because most agencies optimize for retainers, not results.
+            Our team is built from ex-in-house growth leads, data analysts, and creative
+            directors who've sat on both sides of the budget — and know exactly what
+            "ROI" needs to mean.
+          </p>
+
+          <div class="about-stats">
+            <div class="about-stat" data-aos="fade-up" data-aos-delay="200">
+              <span class="about-stat-num gradient-text" data-count="150" data-suffix="+">0+</span>
+              <span class="about-stat-label">Campaigns launched</span>
+            </div>
+            <div class="about-stat" data-aos="fade-up" data-aos-delay="250">
+              <span class="about-stat-num gradient-text" data-count="6" data-suffix="yrs">0yrs</span>
+              <span class="about-stat-label">Avg. client tenure</span>
+            </div>
+            <div class="about-stat" data-aos="fade-up" data-aos-delay="300">
+              <span class="about-stat-num gradient-text" data-count="19" data-suffix="M">0M</span>
+              <span class="about-stat-label">Ad spend managed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- SERVICES (redesigned)        -->
+    <!-- ============================= -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="services-header">
+          <div class="services-header-left">
+            <p class="eyebrow" data-aos="fade-up"><span class="eyebrow-dot"></span> What We Do</p>
+            <h2 class="section-title services-title" data-aos="fade-up" data-aos-delay="100">
+              Full-funnel services,<br>built to <span class="gradient-text">compound.</span>
+            </h2>
+          </div>
+          <p class="services-header-desc" data-aos="fade-up" data-aos-delay="180">
+            Every channel, every touchpoint — engineered as one compounding system that drives measurable growth.
+          </p>
+        </div>
+
+        <div class="services-list">
+
+          <article class="svc-row" data-aos="fade-up" data-aos-delay="0">
+            <div class="svc-row-inner">
+              <span class="svc-num">01</span>
+              <div class="svc-accent-line" aria-hidden="true"></div>
+              <div class="svc-content">
+                <div class="svc-top">
+                  <h3 class="svc-title">Performance Marketing</h3>
+                  <span class="svc-tag">Paid Media</span>
+                </div>
+                <p class="svc-desc">Paid search, paid social, and programmatic campaigns engineered around payback
+                  period, not impressions.</p>
+              </div>
+              <div class="svc-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 12h4l3-9 4 18 3-9h4" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-row" data-aos="fade-up" data-aos-delay="60">
+            <div class="svc-row-inner">
+              <span class="svc-num">02</span>
+              <div class="svc-accent-line" aria-hidden="true"></div>
+              <div class="svc-content">
+                <div class="svc-top">
+                  <h3 class="svc-title">SEO &amp; Content</h3>
+                  <span class="svc-tag">Organic Growth</span>
+                </div>
+                <p class="svc-desc">Technical audits and content systems that compound traffic long after launch.</p>
+              </div>
+              <div class="svc-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M21 21l-4.3-4.3" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-row" data-aos="fade-up" data-aos-delay="120">
+            <div class="svc-row-inner">
+              <span class="svc-num">03</span>
+              <div class="svc-accent-line" aria-hidden="true"></div>
+              <div class="svc-content">
+                <div class="svc-top">
+                  <h3 class="svc-title">Creative &amp; Brand</h3>
+                  <span class="svc-tag">Visual Identity</span>
+                </div>
+                <p class="svc-desc">Scroll-stopping creative production for every channel, from statics to short-form
+                  video.</p>
+              </div>
+              <div class="svc-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                  <rect x="14" y="14" width="7" height="7" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-row" data-aos="fade-up" data-aos-delay="180">
+            <div class="svc-row-inner">
+              <span class="svc-num">04</span>
+              <div class="svc-accent-line" aria-hidden="true"></div>
+              <div class="svc-content">
+                <div class="svc-top">
+                  <h3 class="svc-title">Marketing Analytics</h3>
+                  <span class="svc-tag">Data &amp; Attribution</span>
+                </div>
+                <p class="svc-desc">Custom attribution and dashboarding so you know which dollar produced which result.
+                </p>
+              </div>
+              <div class="svc-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 4v16h16" />
+                  <path d="M4 15l5-5 4 4 7-7" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-row" data-aos="fade-up" data-aos-delay="240">
+            <div class="svc-row-inner">
+              <span class="svc-num">05</span>
+              <div class="svc-accent-line" aria-hidden="true"></div>
+              <div class="svc-content">
+                <div class="svc-top">
+                  <h3 class="svc-title">Lifecycle &amp; CRM</h3>
+                  <span class="svc-tag">Retention</span>
+                </div>
+                <p class="svc-desc">Email, SMS, and retention flows that turn one-time buyers into repeat revenue,
+                  backed by cohort-level reporting your finance team will actually trust.</p>
+              </div>
+              <div class="svc-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="svc-row" data-aos="fade-up" data-aos-delay="300">
+            <div class="svc-row-inner">
+              <span class="svc-num">06</span>
+              <div class="svc-accent-line" aria-hidden="true"></div>
+              <div class="svc-content">
+                <div class="svc-top">
+                  <h3 class="svc-title">Strategy &amp; Consulting</h3>
+                  <span class="svc-tag">Fractional CMO</span>
+                </div>
+                <p class="svc-desc">Fractional CMO support without the full-time headcount.</p>
+              </div>
+              <div class="svc-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z" />
+                </svg>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- WHY CHOOSE US -->
+    <!-- ============================= -->
+    <section class="why section-light" id="why">
+      <div class="container why-grid">
+        <div class="why-copy">
+          <p class="eyebrow" data-aos="fade-up"><span class="eyebrow-dot"></span> Why Stackly</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+            Built for brands that want proof, not promises.
+          </h2>
+          <p class="section-lead" data-aos="fade-up" data-aos-delay="150">
+           Every engagement starts with a clear baseline and ends with measurable results—no vanity metrics, just transparent reporting and smart budget management.
+          </p>
+          <a href="404.html" class="btn btn-primary" style="margin-top: 20px;" data-aos="fade-up" data-aos-delay="200">Get Your Growth Audit</a>
+        </div>
+
+        <div class="why-list">
+          <div class="why-item" data-aos="fade-up" data-aos-delay="0">
+            <span class="why-num gradient-text">01</span>
+            <div>
+              <h3>Radical transparency</h3>
+              <p>Live shared dashboards — you see the same numbers we do, updated daily.</p>
+            </div>
+          </div>
+          <div class="why-item" data-aos="fade-up" data-aos-delay="80">
+            <span class="why-num gradient-text">02</span>
+            <div>
+              <h3>Senior team, every time</h3>
+              <p>No junior hand-offs. The strategist in your kickoff call runs your account.</p>
+            </div>
+          </div>
+          <div class="why-item" data-aos="fade-up" data-aos-delay="160">
+            <span class="why-num gradient-text">03</span>
+            <div>
+              <h3>Channel-agnostic strategy</h3>
+              <p>We recommend the channel mix that fits your unit economics — not our specialty.</p>
+            </div>
+          </div>
+          <div class="why-item" data-aos="fade-up" data-aos-delay="240">
+            <span class="why-num gradient-text">04</span>
+            <div>
+              <h3>Month-to-month contracts</h3>
+              <p>We keep clients with results, not lock-in. Cancel anytime with 30 days' notice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- PORTFOLIO / CASE STUDIES -->
+    <!-- ============================= -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-aos="fade-up"><span class="eyebrow-dot"></span> Case Studies</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Results our clients could put on a balance
+            sheet.</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card tilt-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="work-media work-media-a" aria-hidden="true">
+              <img src="assets/images/digital-marketing-2.webp" alt="Kindred Home Case Study" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-card-top">
+                <span class="work-tag">E-commerce</span>
+                <span class="work-result">+312% ROAS</span>
+              </div>
+              <h3>Kindred Home</h3>
+              <p>Rebuilt paid social funnel and creative testing framework for a DTC furniture brand.</p>
+              <span class="work-link">View case study <span aria-hidden="true">→</span></span>
+            </div>
+          </article>
+
+          <article class="work-card tilt-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="work-media work-media-b" aria-hidden="true">
+              <img src="assets/images/digital-marketing-3.webp" alt="Northbeam Analytics Case Study" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-card-top">
+                <span class="work-tag">SaaS</span>
+                <span class="work-result">4.1x Pipeline</span>
+              </div>
+              <h3>Northbeam Analytics</h3>
+              <p>SEO + paid search program that took a B2B SaaS from 900 to 14,000 monthly organic visits.</p>
+              <span class="work-link">View case study <span aria-hidden="true">→</span></span>
+            </div>
+          </article>
+
+          <article class="work-card tilt-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="work-media work-media-c" aria-hidden="true">
+              <img src="assets/images/digital-marketing-4.webp" alt="Farrow & Finch Case Study" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-card-top">
+                <span class="work-tag">Retail</span>
+                <span class="work-result">-38% CAC</span>
+              </div>
+              <h3>Farrow &amp; Finch</h3>
+              <p>Full-funnel media mix optimization across Meta, TikTok, and Google Shopping.</p>
+              <span class="work-link">View case study <span aria-hidden="true">→</span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= 
+           TESTIMONIALS 
+     ============================= -->
+    <section class="testimonials section-light" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-aos="fade-up"><span class="eyebrow-dot"></span> Client Voices</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Don't take our word for it.</h2>
+        </div>
+
+        <div class="testimonial-slider" data-aos="fade-up" data-aos-delay="150">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-slide">
+              <div class="testimonial-slide-grid">
+                <div class="testimonial-stats-card" data-aos="fade-right">
+                  <span class="mono-label">SPOTLIGHT</span>
+                  <div class="testimonial-stat-num">-38%</div>
+                  <div class="testimonial-stat-tag">Average CAC reduction</div>
+                </div>
+                <div class="testimonial-content">
+                  <div class="quote-mark" aria-hidden="true">"</div>
+                  <p class="testimonial-quote">Stackly is the first agency we've worked with that talks about payback
+                    period
+                    before impressions. Our CAC dropped 38% in the first quarter.</p>
+                  <div class="testimonial-person">
+                    <img class="testimonial-avatar" src="assets/images/team-1.webp" alt="Maya Kessler" loading="lazy">
+                    <div class="testimonial-info">
+                      <p class="testimonial-name">Maya Kessler</p>
+                      <p class="testimonial-role">CMO, Farrow &amp; Finch</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-slide-grid">
+                <div class="testimonial-stats-card">
+                  <span class="mono-label">SPOTLIGHT</span>
+                  <div class="testimonial-stat-num">4.1x</div>
+                  <div class="testimonial-stat-tag">Pipeline generated</div>
+                </div>
+                <div class="testimonial-content">
+                  <div class="quote-mark" aria-hidden="true">"</div>
+                  <p class="testimonial-quote">They rebuilt our entire attribution model in the first month. We finally
+                    know
+                    which channel actually drives revenue.</p>
+                  <div class="testimonial-person">
+                    <img class="testimonial-avatar" src="assets/images/team-2.webp" alt="Daniel Reyes" loading="lazy">
+                    <div class="testimonial-info">
+                      <p class="testimonial-name">Daniel Reyes</p>
+                      <p class="testimonial-role">Founder, Northbeam Analytics</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-slide-grid">
+                <div class="testimonial-stats-card">
+                  <span class="mono-label">SPOTLIGHT</span>
+                  <div class="testimonial-stat-num">15x</div>
+                  <div class="testimonial-stat-tag">Organic traffic lift</div>
+                </div>
+                <div class="testimonial-content">
+                  <div class="quote-mark" aria-hidden="true">"</div>
+                  <p class="testimonial-quote">Fast, sharp, and refreshingly honest when something isn't working. Our
+                    organic traffic grew 15x in eighteen months.</p>
+                  <div class="testimonial-person">
+                    <img class="testimonial-avatar" src="assets/images/team-3.webp" alt="Sofia Chen" loading="lazy">
+                    <div class="testimonial-info">
+                      <p class="testimonial-name">Sofia Chen</p>
+                      <p class="testimonial-role">Head of Growth, Kindred Home</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button id="testimonialPrev" aria-label="Previous testimonial">←</button>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+            <button id="testimonialNext" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- PRICING PLANS -->
+    <!-- ============================= -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-aos="fade-up"><span class="eyebrow-dot"></span> Pricing</p>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Plans that scale with your ad spend.</h2>
+
+          <div class="billing-toggle" data-aos="fade-up" data-aos-delay="150">
+            <span class="billing-label active" id="labelMonthly">Monthly</span>
+            <button class="toggle-switch" id="billingSwitch" role="switch" aria-checked="false"
+              aria-label="Toggle annual billing">
+              <span class="toggle-knob"></span>
+            </button>
+            <span class="billing-label" id="labelAnnual">Annual <em>save 20%</em></span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card tilt-card" data-aos="fade-up" data-aos-delay="0">
+            <h3>Launch</h3>
+            <p class="price-desc">For brands testing their first paid channels.</p>
+            <p class="price-amount">$<span class="price-num" data-monthly="1900"
+                data-annual="1520">1900</span><span>/mo</span></p>
+            <ul class="price-features">
+              <li>1 paid channel</li>
+              <li>Monthly reporting</li>
+              <li>Creative refresh (2/mo)</li>
+              <li>Shared Slack channel</li>
+            </ul>
+            <a href="404.html" class="btn btn-glass btn-block">Get Started</a>
+          </div>
+
+          <div class="price-card price-card-featured tilt-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="price-badge">Most Popular</span>
+            <h3>Growth</h3>
+            <p class="price-desc">For brands ready to scale across channels.</p>
+            <p class="price-amount">$<span class="price-num" data-monthly="4200"
+                data-annual="3360">4200</span><span>/mo</span></p>
+            <ul class="price-features">
+              <li>Up to 4 paid channels</li>
+              <li>Weekly reporting + live dashboard</li>
+              <li>Creative refresh (6/mo)</li>
+              <li>Dedicated senior strategist</li>
+              <li>SEO foundations included</li>
+            </ul>
+            <a href="404.html" class="btn btn-primary btn-block">Get Started</a>
+          </div>
+
+          <div class="price-card tilt-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>Scale</h3>
+            <p class="price-desc">For established teams managing $100K+ / mo.</p>
+            <p class="price-amount price-amount-custom">Custom</p>
+            <ul class="price-features">
+              <li>Unlimited channels</li>
+              <li>Real-time dashboard + weekly syncs</li>
+              <li>Full creative studio access</li>
+              <li>Fractional CMO advisory</li>
+            </ul>
+            <a href="404.html" class="btn btn-glass btn-block">Talk to Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FAQ -->
+    <!-- ============================= -->
+    <section class="faq section-light" id="faq">
+      <div class="container faq-layout">
+
+        <!-- LEFT: Sticky header + trust card -->
+        <div class="faq-left" data-aos="fade-up">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> FAQ</p>
+          <h2 class="section-title faq-title">Questions,<br>answered<br><span class="faq-title-accent">directly.</span></h2>
+          <p class="faq-lead">Can't find what you're looking for? <a href="404.html" class="faq-link">Send us a message</a>.</p>
+
+          <div class="faq-trust-card">
+            <div class="faq-trust-item">
+              <span class="faq-trust-num">150+</span>
+              <span class="faq-trust-label">Campaigns launched</span>
+            </div>
+            <div class="faq-trust-sep"></div>
+            <div class="faq-trust-item">
+              <span class="faq-trust-num">4.9★</span>
+              <span class="faq-trust-label">Client satisfaction</span>
+            </div>
+            <div class="faq-trust-sep"></div>
+            <div class="faq-trust-item">
+              <span class="faq-trust-num">0</span>
+              <span class="faq-trust-label">Lock-in contracts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Accordion -->
+        <div class="faq-list" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-num">01</span>
+              <span class="faq-q-text">How quickly will we see results?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Paid channels typically show early signal within 2–3 weeks. SEO and content programs are longer plays — expect meaningful movement by month 3–4, compounding from there.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-num">02</span>
+              <span class="faq-q-text">Do you require long-term contracts?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>No. All plans are month-to-month with a 30-day notice period. We'd rather earn your business every month than lock you in.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-num">03</span>
+              <span class="faq-q-text">What industries do you specialize in?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Most of our client base is e-commerce, SaaS, and consumer retail — but the core skill set transfers well beyond those verticals.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-num">04</span>
+              <span class="faq-q-text">Who owns the ad accounts and data?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>You do, always. All accounts, pixels, and data live under your ownership from day one — no agency lock-in on your own assets.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-q-num">05</span>
+              <span class="faq-q-text">Can you work alongside our in-house team?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes — many clients use us to extend an existing team, whether that's owning a single channel or providing senior strategic oversight.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- CONTACT CALL-TO-ACTION -->
+    <!-- ============================= -->
+    <section class="contact-cta" id="contact">
+      <div class="container">
+        <div class="cta-box" data-aos="zoom-in">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <p class="eyebrow cta-eyebrow"><span class="eyebrow-dot"></span> Let's Talk</p>
+          <h2 class="cta-headline">Ready to see what your budget could actually do?</h2>
+          <p class="cta-sub">Book a free 30-minute growth audit — we'll review your current funnel and hand you three
+            findings you can act on immediately, no strings attached.</p>
+
+          <form class="cta-form" id="ctaForm">
+            <div class="cta-form-row">
+              <input type="text" name="name" placeholder="Your name" required>
+              <input type="email" name="email" placeholder="Work email" required>
+            </div>
+            <div class="cta-form-row">
+              <input type="text" name="company" placeholder="Company">
+              <input type="text" name="budget" placeholder="Monthly ad budget">
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Book My Growth Audit</button>
+          </form>
+          <p class="cta-note" id="ctaNote"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- FOOTER -->
+  <!-- ============================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <img src="assets/images/stackly-logo.png" alt="Stackly" class="logo-img">
+        </a>
+        <p>Performance marketing for brands that measure in revenue, not reach.</p>
+        <div class="footer-social">
+          <a href="404.html" aria-label="Twitter / X">𝕏</a>
+          <a href="404.html" aria-label="LinkedIn">in</a>
+          <a href="404.html" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="404.html">About</a>
+        <a href="404.html">Case Studies</a>
+        <a href="404.html">Pricing</a>
+        <a href="404.html">FAQ</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="404.html">Performance Marketing</a>
+        <a href="404.html">SEO &amp; Content</a>
+        <a href="404.html">Creative &amp; Brand</a>
+        <a href="404.html">Lifecycle &amp; CRM</a>
+      </div>
+
+      <div class="footer-col footer-newsletter">
+        <h4>Stay in the loop</h4>
+        <p>Monthly growth insights, no fluff.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="you@company.com" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Stackly Marketing Studio. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
