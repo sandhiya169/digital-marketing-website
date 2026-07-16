@@ -343,11 +343,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const ctaNote = document.getElementById('ctaNote');
 
   if (ctaForm) {
+    // Clear form on load (handles bfcache/back button)
+    window.addEventListener('pageshow', () => {
+      ctaForm.reset();
+    });
+
     ctaForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const nameField = ctaForm.querySelector('[name="name"]');
-      ctaNote.textContent = `Thanks${nameField.value ? ', ' + nameField.value : ''} — we'll be in touch within one business day.`;
       ctaForm.reset();
+      window.location.href = '404.html';
     });
   }
 
@@ -358,9 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (newsletterForm) {
     newsletterForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const input = newsletterForm.querySelector('input');
-      input.value = 'Subscribed ✓';
-      input.disabled = true;
+      window.location.href = '404.html';
     });
   }
 

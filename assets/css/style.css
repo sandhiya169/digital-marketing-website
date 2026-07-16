@@ -1209,13 +1209,47 @@ h4 {
 .why-item {
   display: flex;
   gap: 24px;
-  padding: 26px 0;
+  padding: 26px 20px;
+  margin: 0 -20px;
+  border-radius: 12px;
   border-bottom: 1px solid var(--obsidian-line);
-  transition: padding-left .35s var(--ease);
+  position: relative;
+  transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.why-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  background: var(--gradient-brand);
+  border-radius: 4px;
+  transform: scaleY(0);
+  opacity: 0;
+  transform-origin: center;
+  transition: transform 0.4s var(--ease), opacity 0.4s var(--ease);
 }
 
 .why-item:hover {
-  padding-left: 10px;
+  background-color: var(--glass-bg);
+  border-bottom-color: transparent;
+  transform: translateX(10px);
+}
+
+.why-item:hover::before {
+  transform: scaleY(1);
+  opacity: 1;
+}
+
+.why-item .why-num {
+  transition: color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.why-item:hover .why-num {
+  color: var(--violet);
+  transform: scale(1.15);
 }
 
 .why-item:first-child {

@@ -15,6 +15,9 @@
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
     rel="stylesheet">
 
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
   <!-- AOS (Animate On Scroll) -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
@@ -39,7 +42,7 @@
       </a>
 
       <nav class="main-nav" id="mainNav">
-        <a href="index.html">Home</a>
+        <a href="index.html" class="active">Home</a>
         <a href="404.html">About</a>
         <a href="404.html">Services</a>
         <a href="404.html">Blog</a>
@@ -48,7 +51,7 @@
       </nav>
 
       <div class="header-actions">
-        <a href="404.html" class="btn btn-primary btn-sm">Start a Project</a>
+        <a href="404.html" class="btn btn-primary btn-sm">Login</a>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -85,7 +88,8 @@
           </p>
           <div class="hero-cta-row" data-aos="fade-up" data-aos-delay="300">
             <a href="404.html" class="btn btn-primary btn-lg">Book a Growth Audit</a>
-            <a href="404.html" class="btn btn-glass btn-lg">See Our Work <span aria-hidden="true">→</span></a>
+            <a href="404.html" class="btn btn-glass btn-lg">See Our Work <i class="fa-solid fa-arrow-right"
+                aria-hidden="true"></i></a>
           </div>
 
           <div class="hero-trust" data-aos="fade-up" data-aos-delay="380">
@@ -127,7 +131,7 @@
             <span class="chip-dot"></span> Campaign live
           </div>
           <div class="floating-chip chip-b" aria-hidden="true">
-            ↑ 38% CTR this week
+            <i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i> 38% CTR this week
           </div>
         </div>
       </div>
@@ -347,9 +351,11 @@
             Built for brands that want proof, not promises.
           </h2>
           <p class="section-lead" data-aos="fade-up" data-aos-delay="150">
-           Every engagement starts with a clear baseline and ends with measurable results—no vanity metrics, just transparent reporting and smart budget management.
+            Every engagement starts with a clear baseline and ends with measurable results—no vanity metrics, just
+            transparent reporting and smart budget management.
           </p>
-          <a href="404.html" class="btn btn-primary" style="margin-top: 20px;" data-aos="fade-up" data-aos-delay="200">Get Your Growth Audit</a>
+          <a href="404.html" class="btn btn-primary" style="margin-top: 20px;" data-aos="fade-up"
+            data-aos-delay="200">Get Your Growth Audit</a>
         </div>
 
         <div class="why-list">
@@ -408,7 +414,8 @@
               </div>
               <h3>Kindred Home</h3>
               <p>Rebuilt paid social funnel and creative testing framework for a DTC furniture brand.</p>
-              <span class="work-link">View case study <span aria-hidden="true">→</span></span>
+              <a href="404.html" class="work-link">View case study <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -423,7 +430,8 @@
               </div>
               <h3>Northbeam Analytics</h3>
               <p>SEO + paid search program that took a B2B SaaS from 900 to 14,000 monthly organic visits.</p>
-              <span class="work-link">View case study <span aria-hidden="true">→</span></span>
+              <a href="404.html" class="work-link">View case study <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
           </article>
 
@@ -438,7 +446,8 @@
               </div>
               <h3>Farrow &amp; Finch</h3>
               <p>Full-funnel media mix optimization across Meta, TikTok, and Google Shopping.</p>
-              <span class="work-link">View case study <span aria-hidden="true">→</span></span>
+              <a href="404.html" class="work-link">View case study <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
           </article>
         </div>
@@ -525,9 +534,10 @@
           </div>
 
           <div class="testimonial-controls">
-            <button id="testimonialPrev" aria-label="Previous testimonial">←</button>
+            <button id="testimonialPrev" aria-label="Previous testimonial"><i
+                class="fa-solid fa-arrow-left"></i></button>
             <div class="testimonial-dots" id="testimonialDots"></div>
-            <button id="testimonialNext" aria-label="Next testimonial">→</button>
+            <button id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
       </div>
@@ -608,8 +618,10 @@
         <!-- LEFT: Sticky header + trust card -->
         <div class="faq-left" data-aos="fade-up">
           <p class="eyebrow"><span class="eyebrow-dot"></span> FAQ</p>
-          <h2 class="section-title faq-title">Questions,<br>answered<br><span class="faq-title-accent">directly.</span></h2>
-          <p class="faq-lead">Can't find what you're looking for? <a href="404.html" class="faq-link">Send us a message</a>.</p>
+          <h2 class="section-title faq-title">Questions,<br>answered<br><span class="faq-title-accent">directly.</span>
+          </h2>
+          <p class="faq-lead">Can't find what you're looking for? <a href="404.html" class="faq-link">Send us a
+              message</a>.</p>
 
           <div class="faq-trust-card">
             <div class="faq-trust-item">
@@ -637,13 +649,15 @@
               <span class="faq-q-num">01</span>
               <span class="faq-q-text">How quickly will we see results?</span>
               <span class="faq-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 5v14M5 12h14"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14" />
                 </svg>
               </span>
             </button>
             <div class="faq-answer">
-              <p>Paid channels typically show early signal within 2–3 weeks. SEO and content programs are longer plays — expect meaningful movement by month 3–4, compounding from there.</p>
+              <p>Paid channels typically show early signal within 2–3 weeks. SEO and content programs are longer plays —
+                expect meaningful movement by month 3–4, compounding from there.</p>
             </div>
           </div>
 
@@ -652,13 +666,15 @@
               <span class="faq-q-num">02</span>
               <span class="faq-q-text">Do you require long-term contracts?</span>
               <span class="faq-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 5v14M5 12h14"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14" />
                 </svg>
               </span>
             </button>
             <div class="faq-answer">
-              <p>No. All plans are month-to-month with a 30-day notice period. We'd rather earn your business every month than lock you in.</p>
+              <p>No. All plans are month-to-month with a 30-day notice period. We'd rather earn your business every
+                month than lock you in.</p>
             </div>
           </div>
 
@@ -667,13 +683,15 @@
               <span class="faq-q-num">03</span>
               <span class="faq-q-text">What industries do you specialize in?</span>
               <span class="faq-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 5v14M5 12h14"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14" />
                 </svg>
               </span>
             </button>
             <div class="faq-answer">
-              <p>Most of our client base is e-commerce, SaaS, and consumer retail — but the core skill set transfers well beyond those verticals.</p>
+              <p>Most of our client base is e-commerce, SaaS, and consumer retail — but the core skill set transfers
+                well beyond those verticals.</p>
             </div>
           </div>
 
@@ -682,13 +700,15 @@
               <span class="faq-q-num">04</span>
               <span class="faq-q-text">Who owns the ad accounts and data?</span>
               <span class="faq-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 5v14M5 12h14"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14" />
                 </svg>
               </span>
             </button>
             <div class="faq-answer">
-              <p>You do, always. All accounts, pixels, and data live under your ownership from day one — no agency lock-in on your own assets.</p>
+              <p>You do, always. All accounts, pixels, and data live under your ownership from day one — no agency
+                lock-in on your own assets.</p>
             </div>
           </div>
 
@@ -697,13 +717,15 @@
               <span class="faq-q-num">05</span>
               <span class="faq-q-text">Can you work alongside our in-house team?</span>
               <span class="faq-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 5v14M5 12h14"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14" />
                 </svg>
               </span>
             </button>
             <div class="faq-answer">
-              <p>Yes — many clients use us to extend an existing team, whether that's owning a single channel or providing senior strategic oversight.</p>
+              <p>Yes — many clients use us to extend an existing team, whether that's owning a single channel or
+                providing senior strategic oversight.</p>
             </div>
           </div>
 
@@ -748,14 +770,14 @@
   <footer class="site-footer">
     <div class="container footer-top">
       <div class="footer-brand">
-        <a href="#top" class="logo">
+        <a href="index.html" class="logo">
           <img src="assets/images/stackly-logo.png" alt="Stackly" class="logo-img">
         </a>
         <p>Performance marketing for brands that measure in revenue, not reach.</p>
         <div class="footer-social">
-          <a href="404.html" aria-label="Twitter / X">𝕏</a>
-          <a href="404.html" aria-label="LinkedIn">in</a>
-          <a href="404.html" aria-label="Instagram">◎</a>
+          <a href="404.html" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
         </div>
       </div>
 
@@ -782,7 +804,7 @@
         <p>Monthly growth insights, no fluff.</p>
         <form class="newsletter-form" id="newsletterForm">
           <input type="email" placeholder="you@company.com" required>
-          <button type="submit" aria-label="Subscribe">→</button>
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
         </form>
       </div>
     </div>
@@ -796,7 +818,7 @@
     </div>
   </footer>
 
-  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
